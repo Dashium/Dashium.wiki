@@ -13,4 +13,17 @@ docker run -d -p 8000:3000 --name dashium --restart=always -v /var/run/docker.so
 
 ----------------------------------------
 
-```bash```
+Network:
+```bash
+docker network create dashium_network
+```
+
+Server (React):
+```bash
+docker run -d --name dashium_server --network dashium_network -p 8000:3000 dashium
+```
+
+API:
+```bash
+docker run -d --name dashium_api --network dashium_network -p 8080:8080 dashium
+```
