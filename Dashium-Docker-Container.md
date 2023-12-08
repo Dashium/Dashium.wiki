@@ -27,3 +27,12 @@ API:
 ```bash
 docker run -d --name dashium_api --network dashium_network -p 8080:8080 dashium
 ```
+
+----------------------------------------
+
+Docker Compose:
+```bash
+git clone https://github.com/Dashium/Dashium_Docker
+cd Dashium_Docker
+docker-compose up -d
+```
